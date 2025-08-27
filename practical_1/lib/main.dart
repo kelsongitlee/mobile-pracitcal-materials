@@ -15,7 +15,7 @@ class MainApp extends StatelessWidget {
         title: const Text('Hello FLutter'),
         backgroundColor: Colors.blue,
         ),
-        body: Center(
+        body: const Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [

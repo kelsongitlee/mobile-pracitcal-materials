@@ -169,6 +169,7 @@ class _MyHomePageState extends State<MyHomePage> {
                         _bmiImage
                     ),
                   ),
+
                   Container(
                     width: 150,
                     height: 150,

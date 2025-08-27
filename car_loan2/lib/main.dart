@@ -155,7 +155,6 @@ class _MyHomePageState extends State<MyHomePage> {
         key: _formKey,
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
-          spacing: 10,
           children: <Widget>[
             TextFormField(
               decoration: InputDecoration(labelText: 'Loan Amount'),
@@ -183,6 +182,7 @@ class _MyHomePageState extends State<MyHomePage> {
               },
             ),
 
+            const SizedBox(height: 10), // <-- ADD THIS
 
             DropdownButtonFormField(
               value: _loanPeriod,
